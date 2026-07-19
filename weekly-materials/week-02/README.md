@@ -1,3 +1,37 @@
-# week-02
+# 2주차: Pandas 기초와 데이터 처리
 
-Placeholder for week 02 curriculum draft materials.
+## 내용 요약
+
+- `Series`와 `DataFrame`을 만들고 Pandas의 기본 자료 구조를 익힙니다.
+- `columns`, `index`, `head`, `tail`, `shape`, `info`로 데이터 구조를 확인합니다.
+- 열 선택, 비교·논리 연산자, `loc`, `iloc`, `isin`을 이용해 데이터를 필터링합니다.
+- `isna`, `fillna`, `replace`, `dropna`로 결측치를 확인하고 처리합니다.
+- `describe`, `agg`, `groupby`로 기초 통계를 계산하고 행·열을 추가하거나 삭제합니다.
+- 8행짜리 Netflix 예제 데이터를 직접 만들고 CSV로 불러오거나 저장합니다.
+
+## 자료 구성
+
+| 파일 | 설명 |
+| --- | --- |
+| `[2주차]Pandas(빈칸).ipynb` | 개념 설명, 이미지 슬라이드, 실습 빈칸이 포함된 전체 학습 노트북 |
+| `[2주차]Pandas(정답).ipynb` | Pandas 시작부터 `isin` 필터링까지의 정답 코드 |
+| `netflix_selena.csv` | 8행 9열 Netflix 실습 데이터. `director`, `country`, `listed_in`에 결측치 포함 |
+| `assets/` | 추가 보조 자료를 배치하기 위한 폴더 |
+
+## 실행 환경
+
+- Python 3
+- Pandas, NumPy, Matplotlib
+- 임베디드 슬라이드 확인에는 별도 파일이 필요하지 않습니다.
+
+## 수정사항
+
+### 현재 확인된 사항
+
+- `정답` 노트북은 02.4 필터링까지 제공되지만, `빈칸` 노트북은 02.7 행·열 편집까지 이어집니다. 결측치·통계·행열 편집 구간의 별도 정답 보강이 필요합니다.
+- CSV 경로가 `/content/netflix_selena.csv`와 상대 경로로 혼용되어 있습니다. 로컬 실행 시 상대 경로로 맞춰야 합니다.
+- 외부 단축 링크와 많은 임베디드 이미지가 포함되어 있으므로 링크 유효성과 대체 텍스트를 추후 점검하는 것이 좋습니다.
+
+### 변경 기록
+
+- 2026-07-19: 두 노트북과 CSV의 전체 흐름을 대조해 학습 범위와 정답 제공 범위를 문서화했습니다.

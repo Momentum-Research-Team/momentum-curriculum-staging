@@ -1,7 +1,39 @@
-# weekly-materials
+# 주차별 학습 자료
 
-This directory contains staged curriculum content organized by instructional week (`week-01` through `week-12`).
+`weekly-materials`는 데이터 분석 기초부터 머신러닝 입문까지의 실습 자료를 주차별로 정리한 디렉터리입니다. 각 주차의 세부 학습 내용, 파일 역할, 실행 전 확인 사항은 해당 폴더의 `README.md`에서 확인할 수 있습니다.
 
-Each week includes:
-- `README.md` for notes, objectives, and draft checkpoints
-- `assets/` for week-specific files such as slides, notebooks, and supporting media
+## 전체 구성
+
+| 주차 | 주제 | 자료 상태 |
+| --- | --- | --- |
+| [1주차](week-01/README.md) | NumPy 다차원 배열 인덱싱·슬라이싱 | 실습 노트북 |
+| [2주차](week-02/README.md) | Pandas 기초, 필터링, 결측치·통계 처리 | 실습·정답 노트북, CSV |
+| [3주차](week-03/README.md) | Pandas 결측치 처리와 기초 통계 과제 | 실습 노트북, CSV |
+| [4주차](week-04/README.md) | Matplotlib 데이터 시각화 | 실습 노트북, Titanic CSV |
+| [5주차](week-05/README.md) | Seaborn 데이터 시각화 | 실습 노트북 |
+| [6주차](week-06/README.md) | 웹 크롤링 기초 | 실습 노트북 |
+| [7주차](week-07/README.md) | 데이터 준비, 병합, 전처리, 파생 변수 | 실습·정답 노트북 |
+| [8주차](week-08/README.md) | 분류 모델과 평가 지표 | 실습 노트북, Titanic CSV |
+| [9주차](week-09/README.md) | 회귀 모델과 분류 평가 지표 복습 | 실습·과제 노트북, CSV |
+| [10주차](week-10/README.md) | 비지도 학습과 K-Means 군집화 | 실습·예시 노트북, CSV |
+| [11주차](week-11/README.md) | 미정 | 자료 등록 전 |
+| [12주차](week-12/README.md) | 미정 | 자료 등록 전 |
+
+## 공통 사용 방법
+
+1. 해당 주차 폴더의 `README.md`에서 필요한 파일과 외부 의존성을 확인합니다.
+2. 노트북과 CSV 파일의 상대 경로가 유지되도록 주차 폴더를 작업 디렉터리로 사용합니다.
+3. 파일명에 `빈칸`, `실습`, `과제`가 포함된 노트북은 학습자가 코드를 작성하는 용도입니다.
+4. 웹 크롤링이나 `seaborn.load_dataset()`을 사용하는 실습은 인터넷 연결이 필요할 수 있습니다.
+
+## 수정사항
+
+### 현재 확인된 사항
+
+- 7주차 노트북이 참조하는 Olist 원본 CSV는 현재 폴더에 포함되어 있지 않습니다.
+- 11주차와 12주차에는 아직 학습 자료가 등록되지 않았습니다.
+- 일부 실습 노트북에는 의도된 빈칸과 실행 순서상 오류가 함께 있으므로, 주차별 README의 확인 사항을 먼저 읽어 주세요.
+
+### 변경 기록
+
+- 2026-07-19: 전체 자료를 검토하고 주차별 주제, 파일 구성, 실행 조건과 후속 수정 필요 사항을 문서화했습니다.
